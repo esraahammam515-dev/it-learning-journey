@@ -8,11 +8,16 @@ Hello! I'm an IT student.
 
 
 -Learn programming
+
 -Learn Networking
+
 -Learn Front-End Development
+
 -Build Real Projects
 
 ## Skills I'm learning 
 -Computer Fundamentals 
+
 -Java
+
 -Git &GitHub
