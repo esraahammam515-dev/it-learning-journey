@@ -4,15 +4,15 @@ My learning journey in information technology
 
 Hello! I'm an IT student.
 
-##My Goals 
+## My Goals 
 
 
-Learn programming
-Learn Networking
-Learn Front-End Development
-Build Real Projects
+-Learn programming
+-Learn Networking
+-Learn Front-End Development
+-Build Real Projects
 
 ## Skills I'm learning 
-Computer Fundamentals 
-Java
-Git &GitHub
+-Computer Fundamentals 
+-Java
+-Git &GitHub
